@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="udaya_primary">#123B35</color>
+    <color name="udaya_secondary">#F5B85B</color>
+    <color name="udaya_success">#16A36B</color>
+    <color name="udaya_bg_light">#F7F5EF</color>
+    <color name="udaya_bg_dark">#17211F</color>
+</resources>

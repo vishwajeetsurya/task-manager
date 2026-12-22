@@ -1,0 +1,480 @@
+<resources>
+    <string name="app_name">Daymark</string>
+    <string name="app_tagline">Calm morning clarity</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_add">Add</string>
+    <string name="action_quick_add">Quick add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_done">Done</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_close">Close</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_log">Log</string>
+    <string name="action_reflect">Reflect</string>
+    <string name="action_focus">Focus</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="today_summary_title">Today\'s rhythm</string>
+    <string name="today_summary_subtitle">%1$d of %2$d completed</string>
+    <string name="today_summary_empty">Begin gently — add a habit or task.</string>
+    <string name="section_habits_today">Daily habits</string>
+    <string name="section_tasks_today">Tasks for today</string>
+    <string name="section_reflection_today">Daily reflection</string>
+    <string name="reflection_prompt_cta">Capture today\'s mood &amp; gratitude</string>
+    <string name="reflection_saved_label">Reflection saved</string>
+    <string name="focus_banner_title">Focus session</string>
+    <string name="focus_banner_subtitle">Deep uninterrupted calm</string>
+
+    <!-- Empty States -->
+    <string name="empty_today_title">A clear sunrise ahead</string>
+    <string name="empty_today_body">Your day is open. Add a small task or morning habit to begin building rhythm.</string>
+    <string name="empty_today_cta">Add your first item</string>
+    <string name="empty_calendar_title">Quiet day</string>
+    <string name="empty_calendar_body">Nothing scheduled or logged on this date yet.</string>
+    <string name="empty_habits_title">No habits yet</string>
+    <string name="empty_habits_body">Consistent small steps shape meaningful days. Create your first habit to track streaks.</string>
+    <string name="empty_habits_cta">Create habit</string>
+    <string name="empty_goals_title">Set your horizon</string>
+    <string name="empty_goals_body">Break long-term aspirations into calm, achievable milestones.</string>
+    <string name="empty_goals_cta">Create goal</string>
+    <string name="empty_insights_title">Insights grow with you</string>
+    <string name="empty_insights_body">Complete a few tasks, habits, or focus sessions to see your weekly patterns emerge.</string>
+
+    <!-- Quick Add Sheet -->
+    <string name="quick_add_title">Add to Daymark</string>
+    <string name="type_task">Task</string>
+    <string name="type_habit">Habit</string>
+    <string name="type_goal">Goal</string>
+    <string name="type_reflection">Reflection</string>
+    <string name="field_title">Title</string>
+    <string name="field_notes">Notes (optional)</string>
+    <string name="field_category">Category (optional)</string>
+    <string name="field_priority">Priority</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="field_due_date">Date</string>
+    <string name="field_recurrence">Repeat</string>
+    <string name="recurrence_none">Once</string>
+    <string name="recurrence_daily">Daily</string>
+    <string name="recurrence_weekly">Weekly</string>
+    <string name="recurrence_monthly">Monthly</string>
+    <string name="field_target_count">Daily target</string>
+    <string name="field_unit">Unit</string>
+    <string name="default_unit_times">times</string>
+    <string name="field_target_date">Target date</string>
+    <string name="field_first_milestone">First milestone (optional)</string>
+    <string name="field_mood">Mood</string>
+    <string name="field_energy">Energy</string>
+    <string name="field_gratitude">Grateful for</string>
+    <string name="field_highlights">Today\'s highlight</string>
+    <string name="field_tomorrow_focus">Tomorrow\'s focus</string>
+    <string name="error_title_required">Please enter a title</string>
+
+    <!-- Calendar -->
+    <string name="calendar_prev_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="calendar_agenda_tasks">Tasks</string>
+    <string name="calendar_agenda_habits">Habit logs</string>
+    <string name="calendar_agenda_reflection">Reflection</string>
+    <string name="calendar_jump_today">Today</string>
+
+    <!-- Habits -->
+    <string name="filter_active">Active</string>
+    <string name="filter_archived">Archived</string>
+    <string name="streak_days">%1$d day streak</string>
+    <string name="habit_progress_format">%1$d / %2$d %3$s</string>
+    <string name="cd_increment_habit">Increment habit progress</string>
+    <string name="cd_toggle_habit">Toggle habit completion</string>
+    <string name="cd_toggle_task">Toggle task completion</string>
+    <string name="cd_delete_item">Delete item</string>
+
+    <!-- Goals -->
+    <string name="goals_filter_all">All</string>
+    <string name="goals_filter_active">Active</string>
+    <string name="goals_filter_completed">Completed</string>
+    <string name="milestone_add_hint">Add a milestone…</string>
+    <string name="milestone_count">%1$d of %2$d milestones</string>
+    <string name="goal_status_completed">Completed</string>
+    <string name="goal_status_active">Active</string>
+    <string name="goal_status_paused">Paused</string>
+
+    <!-- Insights -->
+    <string name="insights_weekly_consistency">Weekly consistency</string>
+    <string name="insights_habits_completed">Habits logged</string>
+    <string name="insights_tasks_completed">Tasks done</string>
+    <string name="insights_focus_minutes">Focus min</string>
+    <string name="insights_best_streak">Best streak</string>
+    <string name="insights_avg_mood">Avg mood</string>
+    <string name="insights_reflections">Reflections</string>
+    <string name="insights_last_7_days">Last 7 days</string>
+
+    <!-- Focus Timer -->
+    <string name="focus_title">Focus timer</string>
+    <string name="focus_mode_quick">10 min</string>
+    <string name="focus_mode_pomodoro">25 min</string>
+    <string name="focus_mode_deep">45 min</string>
+    <string name="focus_session_complete">Focus session saved</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_desc">Use wallpaper colors on Android 12+</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="settings_profile">Personalization</string>
+    <string name="settings_display_name">Your name</string>
+    <string name="settings_display_name_hint">Shown in your morning greeting</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_morning_reminder">Morning reminder</string>
+    <string name="settings_morning_reminder_desc">Gentle daily nudge to review today\'s plan</string>
+    <string name="settings_privacy">Privacy &amp; storage</string>
+    <string name="settings_offline_title">100% offline &amp; private</string>
+    <string name="settings_offline_desc">All tasks, habits, goals, and reflections stay strictly on your device. No account, no cloud sync, no ads.</string>
+    <string name="settings_version">Daymark v%1$s</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Daily Reminders</string>
+    <string name="notif_channel_desc">Gentle morning routine reminders from Daymark</string>
+    <string name="notif_morning_title">A fresh start awaits</string>
+    <string name="notif_morning_body">Take a calm minute to check today\'s habits and priorities.</string>
+    <string name="permission_notif_denied">Notification permission is off. Enable it in system settings for reminders.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_dawn_banner">Sunrise landscape illustration</string>
+    <string name="cd_empty_illustration">Morning desk illustration</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_quick_add">Add task, habit, goal, or reflection</string>
+    <string name="cd_mood_rating">Mood rating %1$d out of 5</string>
+
+    <!-- Phase 2: Onboarding -->
+    <string name="onboarding_step_of">Step %1$d of %2$d</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_enter_dashboard">Enter Daymark</string>
+    <string name="onboarding_welcome_title">Begin every day with calm clarity</string>
+    <string name="onboarding_welcome_body">Plan tasks, nurture daily habits, and reflect gently — 100% offline, private, and free of distractions.</string>
+    <string name="onboarding_lang_title">Choose your language</string>
+    <string name="onboarding_lang_body">You can change this anytime in Settings.</string>
+    <string name="onboarding_goal_title">What matters most right now?</string>
+    <string name="onboarding_goal_body">We\'ll tailor your morning greeting and focus rhythm around it.</string>
+    <string name="onboarding_goal_consistency">Build steady daily habits</string>
+    <string name="onboarding_goal_focus">Protect deep focus time</string>
+    <string name="onboarding_goal_balance">Balance work &amp; calm</string>
+    <string name="onboarding_goal_milestones">Finish meaningful goals</string>
+    <string name="onboarding_template_title">Start with a gentle template?</string>
+    <string name="onboarding_template_body">Optional starter routines you can edit or delete anytime — or begin with a blank slate.</string>
+    <string name="template_blank_title">Start blank</string>
+    <string name="template_blank_desc">Build your own rhythm from scratch</string>
+    <string name="template_morning_title">Calm morning</string>
+    <string name="template_morning_desc">Hydrate, stretch, meditate &amp; plan top 3</string>
+    <string name="template_focus_title">Deep focus day</string>
+    <string name="template_focus_desc">Deep work block, screen-free lunch &amp; review</string>
+    <string name="template_wellness_title">Mindful wellness</string>
+    <string name="template_wellness_desc">Walk, reading, water &amp; evening gratitude</string>
+    <string name="onboarding_reminder_optional">Enable gentle morning reminder</string>
+    <string name="onboarding_reminder_note">Only asks permission when toggled on.</string>
+    <string name="onboarding_replay">Replay welcome setup</string>
+
+    <!-- Starter template items (only inserted if user explicitly chooses a template) -->
+    <string name="tpl_habit_hydrate">Drink water</string>
+    <string name="tpl_habit_hydrate_unit">glasses</string>
+    <string name="tpl_habit_stretch">Morning stretch</string>
+    <string name="tpl_habit_meditate">Quiet breathing</string>
+    <string name="tpl_habit_unit_min">min</string>
+    <string name="tpl_habit_walk">Daily walk</string>
+    <string name="tpl_habit_read">Read calmly</string>
+    <string name="tpl_habit_unit_pages">pages</string>
+    <string name="tpl_task_top3">Choose today\'s top 3 priorities</string>
+    <string name="tpl_task_deep_work">Protected deep work block</string>
+    <string name="tpl_task_lunch">Screen-free lunch break</string>
+    <string name="tpl_task_review">Evening plan review</string>
+    <string name="tpl_task_gratitude">Write evening gratitude</string>
+
+    <!-- Phase 2: Today Dashboard Counters & Time Blocks -->
+    <string name="counter_completed">Completed</string>
+    <string name="counter_pending">Pending</string>
+    <string name="counter_skipped">Skipped</string>
+    <string name="block_morning">Morning</string>
+    <string name="block_afternoon">Afternoon</string>
+    <string name="block_evening">Evening</string>
+    <string name="block_anytime">Anytime</string>
+    <string name="chip_focus_mode">Focus mode</string>
+    <string name="chip_archived_tasks">Archived</string>
+    <string name="chip_active_tasks">Active</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="skip_reason_prefix">Reason: %1$s</string>
+
+    <!-- Phase 2: Task CRUD, Skip, Undo, Reorder -->
+    <string name="action_skip_task">Skip</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_unskip">Restore</string>
+    <string name="skip_dialog_title">Skip for this day?</string>
+    <string name="skip_dialog_body">Preserves your history without breaking future occurrences.</string>
+    <string name="skip_reason_label">Reason (optional)</string>
+    <string name="snackbar_task_completed">Task completed</string>
+    <string name="snackbar_task_reopened">Task marked pending</string>
+    <string name="snackbar_task_skipped">Task skipped</string>
+    <string name="snackbar_task_archived">Task archived</string>
+    <string name="snackbar_task_restored">Task restored</string>
+    <string name="snackbar_task_deleted">Task deleted</string>
+    <string name="edit_task_title">Edit task</string>
+    <string name="field_start_time">Start time</string>
+    <string name="field_end_time">End time</string>
+    <string name="field_duration_min">Duration (min)</string>
+    <string name="field_time_not_set">Not set</string>
+    <string name="field_clear_time">Clear</string>
+    <string name="recurrence_custom">Custom days</string>
+    <string name="field_select_days">Select days</string>
+    <string name="cd_drag_reorder">Drag to reorder</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="cd_skip_task">Skip task</string>
+    <string name="cd_more_options">More options</string>
+    <string name="duration_minutes_short">%1$d min</string>
+    <string name="task_archived_badge">Archived</string>
+    <string name="empty_archived_tasks">No archived tasks</string>
+    <string name="empty_archived_tasks_body">Tasks you archive appear here safely with their history intact.</string>
+
+    <!-- Phase 2: Habit Tracker Enhancements -->
+    <string name="habit_edit_title">Edit habit</string>
+    <string name="habit_frequency_label">Schedule</string>
+    <string name="habit_freq_daily">Daily</string>
+    <string name="habit_freq_weekly">Weekly</string>
+    <string name="habit_target_days_week">Days per week</string>
+    <string name="habit_consistency_label">%1$d%% consistency</string>
+    <string name="habit_month_overview">Monthly log</string>
+    <string name="habit_reminder_label">Reminder</string>
+    <string name="habit_reminder_off">Off</string>
+    <string name="habit_reminder_set">Set time</string>
+    <string name="habit_scheduled_days_hint">Scheduled days</string>
+    <string name="habit_notif_title">Habit check-in: %1$s</string>
+    <string name="habit_notif_body">A small step today keeps your rhythm steady.</string>
+    <string name="habit_monthly_calendar_title">Completion calendar</string>
+    <string name="cd_habit_calendar">View monthly habit calendar</string>
+    <string name="cd_onboarding_art">Sunrise path illustration</string>
+    <string name="cd_habit_reminder">Habit reminder time</string>
+    <string name="habit_weekly_target_format">%1$d days / week</string>
+    <string name="habit_consistency_this_month">This month</string>
+
+    <!-- Phase 3: Focus Mode -->
+    <string name="focus_mode_5m">5 min</string>
+    <string name="focus_mode_25m">25 min</string>
+    <string name="focus_mode_custom">Custom</string>
+    <string name="focus_custom_minutes">%1$d min</string>
+    <string name="focus_resume">Resume</string>
+    <string name="focus_link_task">Link to a task (optional)</string>
+    <string name="focus_no_task">No task linked</string>
+    <string name="focus_recent_history">Recent sessions</string>
+    <string name="focus_history_empty">Completed focus sessions will appear here.</string>
+    <string name="focus_status_completed">Completed</string>
+    <string name="focus_status_partial">Saved early</string>
+    <string name="focus_save_session">Save session</string>
+
+    <!-- Phase 3: Goal Tracker -->
+    <string name="goals_filter_archived">Archived</string>
+    <string name="goal_status_archived">Archived</string>
+    <string name="goal_create_title">Create goal</string>
+    <string name="goal_edit_title">Edit goal</string>
+    <string name="goal_category_career">Career</string>
+    <string name="goal_category_fitness">Fitness</string>
+    <string name="goal_category_learning">Learning</string>
+    <string name="goal_category_personal">Personal</string>
+    <string name="goal_horizon_label">Time horizon</string>
+    <string name="goal_horizon_days">%1$d days</string>
+    <string name="goal_linked_tasks">Linked tasks</string>
+    <string name="goal_link_task_action">Link task</string>
+    <string name="goal_unlink_task">Unlink</string>
+    <string name="goal_no_available_tasks">No unlinked active tasks available.</string>
+    <string name="goal_weekly_review">Weekly review note</string>
+    <string name="goal_weekly_review_hint">What moved forward this week? What needs adjusting?</string>
+    <string name="goal_weekly_review_saved">Review saved</string>
+    <string name="goal_progress_summary">%1$d / %2$d steps done</string>
+    <string name="goal_milestones_title">Milestones</string>
+    <string name="goal_empty_archived">No archived goals</string>
+    <string name="goal_empty_archived_body">Archived goals stay safely stored here with their milestones intact.</string>
+
+    <!-- Phase 3: Daily Reflection -->
+    <string name="reflection_title">Daily reflection</string>
+    <string name="reflection_prev_day">Previous day</string>
+    <string name="reflection_next_day">Next day</string>
+    <string name="reflection_journal_label">Short journal (optional)</string>
+    <string name="reflection_journal_hint">A calm line about how today unfolded…</string>
+    <string name="reflection_wins_label">Daily wins</string>
+    <string name="reflection_win_hint">Add a small win…</string>
+    <string name="reflection_top3_label">Tomorrow\'s top 3 priorities</string>
+    <string name="reflection_priority_hint">Priority %1$d</string>
+    <string name="reflection_mood_1">Low</string>
+    <string name="reflection_mood_2">Uneasy</string>
+    <string name="reflection_mood_3">Steady</string>
+    <string name="reflection_mood_4">Good</string>
+    <string name="reflection_mood_5">Radiant</string>
+    <string name="reflection_energy_1">Drained</string>
+    <string name="reflection_energy_2">Light</string>
+    <string name="reflection_energy_3">Balanced</string>
+    <string name="reflection_energy_4">Energized</string>
+    <string name="reflection_energy_5">Vibrant</string>
+    <string name="reflection_evening_card_title">Evening check-in</string>
+    <string name="reflection_evening_card_body">Log mood, daily wins &amp; tomorrow\'s top 3</string>
+    <string name="reflection_saved_snackbar">Reflection saved</string>
+    <string name="reflection_empty_past">No reflection recorded for this day.</string>
+
+    <!-- Phase 3: Smart Routine Suggestions (100% Offline Rules) -->
+    <string name="suggestion_badge">Gentle nudge</string>
+    <string name="suggestion_card_title">Want to adjust \"%1$s\"?</string>
+    <string name="suggestion_card_body">Skipped %1$d times recently. Small adjustments make routines easier to keep — no pressure.</string>
+    <string name="suggestion_action_shorter">Shorter (%1$d min)</string>
+    <string name="suggestion_action_move">Move to %1$s</string>
+    <string name="suggestion_action_split">Break into steps</string>
+    <string name="suggestion_action_dismiss">Dismiss</string>
+    <string name="suggestion_split_part1">%1$s — Part 1</string>
+    <string name="suggestion_split_part2">%1$s — Part 2</string>
+    <string name="suggestion_applied_snackbar">Routine adjusted</string>
+
+    <!-- Phase 4: Insights & Analytics -->
+    <string name="insights_daily_rate_title">Today\'s completion rate</string>
+    <string name="insights_daily_rate_subtitle">%1$d of %2$d scheduled done</string>
+    <string name="insights_no_scheduled_today">No scheduled items today</string>
+    <string name="insights_trend_title">Completion trend</string>
+    <string name="insights_range_weekly">7 days</string>
+    <string name="insights_range_monthly">30 days</string>
+    <string name="insights_habit_consistency">Habit consistency</string>
+    <string name="insights_focus_total_title">Focus time</string>
+    <string name="insights_focus_last7">Last 7 days: %1$d min</string>
+    <string name="insights_goal_summary_title">Goal progress</string>
+    <string name="insights_goal_summary_counts">%1$d active • %2$d completed</string>
+    <string name="insights_goal_summary_empty">No active goals yet</string>
+    <string name="insights_heatmap_title">Monthly heatmap</string>
+    <string name="insights_heatmap_less">Less</string>
+    <string name="insights_heatmap_more">More</string>
+    <string name="insights_tasks_done_short">Tasks done</string>
+    <string name="insights_habits_done_short">Habits logged</string>
+
+    <!-- Phase 4: Quiet Hours, Local Backup & Privacy -->
+    <string name="settings_quiet_hours">Quiet hours</string>
+    <string name="settings_quiet_hours_desc">Silence reminders during rest hours</string>
+    <string name="settings_quiet_start">From</string>
+    <string name="settings_quiet_end">Until</string>
+    <string name="settings_backup_title">Local backup</string>
+    <string name="settings_backup_desc">Export or restore your data as a private JSON file. No storage permission required.</string>
+    <string name="settings_export_json">Export JSON</string>
+    <string name="settings_import_json">Import JSON</string>
+    <string name="backup_export_success">Backup exported successfully</string>
+    <string name="backup_export_failed">Could not export backup</string>
+    <string name="backup_import_confirm_title">Restore from backup?</string>
+    <string name="backup_import_confirm_body">This will replace current device records with the selected backup (schema v%1$d, exported %2$s).</string>
+    <string name="backup_import_confirm_action">Restore</string>
+    <string name="backup_import_success">Backup restored</string>
+    <string name="backup_import_invalid">Invalid or unsupported backup file</string>
+    <string name="settings_privacy_info">Privacy information</string>
+    <string name="settings_privacy_info_desc">Learn how Daymark protects your data offline</string>
+    <string name="settings_delete_all">Delete all data</string>
+    <string name="settings_delete_all_desc">Permanently erase all local records on this device</string>
+    <string name="delete_all_confirm_title">Delete all local data?</string>
+    <string name="delete_all_confirm_body">This permanently removes all tasks, habits, goals, focus sessions, reflections, and reminders. This cannot be undone.</string>
+    <string name="delete_all_confirm_action">Delete everything</string>
+    <string name="delete_all_done_snackbar">All local data deleted</string>
+
+    <!-- Phase 4: Privacy Info Screen -->
+    <string name="privacy_title">Privacy &amp; data</string>
+    <string name="privacy_hero_title">Your rhythm stays on your device</string>
+    <string name="privacy_hero_body">Daymark is built strictly offline-first with zero servers, zero accounts, zero tracking, and zero ads.</string>
+    <string name="privacy_section_storage_title">Local storage only</string>
+    <string name="privacy_section_storage_body">All tasks, habits, goals, focus logs, and reflections are stored inside an on-device Room database and DataStore preferences. No data is transmitted over the internet.</string>
+    <string name="privacy_section_backup_title">Private backups via Document Picker</string>
+    <string name="privacy_section_backup_body">JSON export and import use Android\'s Storage Access Framework so you choose where backups live. Daymark never requests broad storage permissions.</string>
+    <string name="privacy_section_notif_title">Minimal permissions</string>
+    <string name="privacy_section_notif_body">Daymark only asks for notification permission when you explicitly enable morning or habit reminders. Quiet hours keep rest times undisturbed.</string>
+    <string name="privacy_section_control_title">Full control &amp; erasure</string>
+    <string name="privacy_section_control_body">You can export your data or permanently erase everything anytime in Settings, or by uninstalling the app.</string>
+
+    <!-- Daymark UX Polish -->
+    <string name="onboarding_name_label">Your name (optional)</string>
+    <string name="onboarding_name_hint">Used in your daily greeting — stored only on this device</string>
+    <string name="onboarding_goal_custom">Custom</string>
+    <string name="onboarding_goal_custom_hint">Write your own focus or goal…</string>
+    <string name="form_more_options">More options</string>
+    <string name="form_fewer_options">Fewer options</string>
+    <string name="form_time_slot_label">When</string>
+    <string name="form_goal_link_label">Link to goal</string>
+    <string name="form_goal_none">No goal</string>
+    <string name="form_habit_name_label">Habit name</string>
+    <string name="form_goal_title_label">Goal title</string>
+    <string name="form_task_title_label">What needs doing?</string>
+    <string name="reflection_add_priority_hint">Add tomorrow\'s priority…</string>
+    <string name="reflection_top3_count">%1$d / 3 added</string>
+    <string name="focus_custom_input_label">Minutes (1–180)</string>
+    <string name="focus_custom_error_range">Enter a duration between 1 and 180 minutes</string>
+    <string name="focus_minus_5m">-5m</string>
+    <string name="focus_minus_1m">-1m</string>
+    <string name="focus_plus_1m">+1m</string>
+    <string name="focus_plus_5m">+5m</string>
+    <string name="goal_details_expand">Details &amp; weekly review</string>
+
+    <!-- Continuous Ringing Alarm System -->
+    <string name="alarm_channel_name">Task &amp; Habit Alarms</string>
+    <string name="alarm_channel_desc">Full-screen continuous alarms that ring until dismissed or completed</string>
+    <string name="alarm_notification_ringing_body">Tap to mark done, snooze, or dismiss</string>
+    <string name="alarm_notification_reminder_body">Time for your scheduled Daymark routine</string>
+    <string name="alarm_action_mark_done">Mark done</string>
+    <string name="alarm_action_snooze_5m">Snooze 5m</string>
+    <string name="alarm_action_snooze_10m">Snooze 10m</string>
+    <string name="alarm_action_dismiss">Dismiss</string>
+    <string name="cd_alarm_ringing">Alarm is ringing</string>
+    <string name="reminder_mode_label">Reminder mode</string>
+    <string name="reminder_mode_off">Off</string>
+    <string name="reminder_mode_notification">Notification</string>
+    <string name="reminder_mode_alarm">Alarm</string>
+    <string name="reminder_mode_alarm_desc">Rings until dismissed, snoozed, or marked done</string>
+    <string name="alarm_perm_dialog_title">Enable reliable alarms</string>
+    <string name="alarm_perm_dialog_body">To ring on time even when your phone is locked or asleep, Daymark uses these optional permissions only for items you set to Alarm mode.</string>
+    <string name="alarm_perm_notif_label">Notifications</string>
+    <string name="alarm_perm_exact_label">Alarms &amp; reminders</string>
+    <string name="alarm_perm_fullscreen_label">Full-screen alert</string>
+    <string name="alarm_perm_open_settings">Allow</string>
+    <string name="alarm_perm_granted">Allowed</string>
+    <string name="alarm_perm_use_notification_fallback">Use notification instead</string>
+    <string name="settings_allow_alarms_quiet_hours">Allow alarms during Quiet Hours</string>
+    <string name="settings_allow_alarms_quiet_hours_desc">Alarm items still ring; standard notifications stay muted</string>
+
+    <!-- Custom Goal Time Horizon -->
+    <string name="goal_horizon_custom">Custom</string>
+    <string name="goal_horizon_custom_days_label">Days (1–1825)</string>
+    <string name="goal_horizon_custom_error">Enter between 1 and 1825 days</string>
+    <string name="goal_horizon_pick_date">Pick end date</string>
+    <string name="goal_horizon_days_badge">%1$d-day goal</string>
+    <string name="goal_time_elapsed_label">Day %1$d of %2$d</string>
+
+    <!-- Compulsory Display Name & Gentle Prompt -->
+    <string name="onboarding_name_required_label">Your name</string>
+    <string name="onboarding_name_required_hint">Required for your daily greeting — stored only on this device</string>
+    <string name="onboarding_name_error_required">Please enter your name to continue</string>
+    <string name="settings_display_name_error_required">Name cannot be empty</string>
+    <string name="today_missing_name_title">Add your name</string>
+    <string name="today_missing_name_body">Personalize your daily greeting offline in Settings.</string>
+    <string name="today_missing_name_cta">Add name</string>
+</resources>

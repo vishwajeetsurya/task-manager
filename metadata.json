@@ -1,0 +1,6 @@
+{
+  "name": "Daymark",
+  "description": "Offline-first daily habit, routine, goal, and reflection tracker built with calm morning clarity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

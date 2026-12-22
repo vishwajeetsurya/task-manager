@@ -1,0 +1,480 @@
+<resources>
+    <string name="app_name">डेमार्क</string>
+    <string name="app_tagline">शांत सकाळची स्पष्टता</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">आज</string>
+    <string name="nav_calendar">दिनदर्शिका</string>
+    <string name="nav_habits">सवयी</string>
+    <string name="nav_goals">ध्येये</string>
+    <string name="nav_insights">निरीक्षणे</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+
+    <!-- Common Actions -->
+    <string name="action_add">जोडा</string>
+    <string name="action_quick_add">त्वरित जोडा</string>
+    <string name="action_save">जतन करा</string>
+    <string name="action_cancel">रद्द करा</string>
+    <string name="action_delete">हटवा</string>
+    <string name="action_back">मागे</string>
+    <string name="action_done">पूर्ण</string>
+    <string name="action_start">सुरू करा</string>
+    <string name="action_pause">थांबवा</string>
+    <string name="action_reset">रीसेट</string>
+    <string name="action_close">बंद करा</string>
+    <string name="action_archive">संग्रहित करा</string>
+    <string name="action_restore">पुनर्संचयित</string>
+    <string name="action_edit">संपादित करा</string>
+    <string name="action_log">नोंदवा</string>
+    <string name="action_reflect">चिंतन</string>
+    <string name="action_focus">एकाग्रता</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">शुभ सकाळ</string>
+    <string name="greeting_afternoon">शुभ दुपार</string>
+    <string name="greeting_evening">शुभ संध्याकाळ</string>
+    <string name="today_summary_title">आजची लय</string>
+    <string name="today_summary_subtitle">%2$d पैकी %1$d पूर्ण</string>
+    <string name="today_summary_empty">सुरुवात हळुवार करा — एखादी सवय किंवा कार्य जोडा.</string>
+    <string name="section_habits_today">दैनंदिन सवयी</string>
+    <string name="section_tasks_today">आजची कामे</string>
+    <string name="section_reflection_today">दैनंदिन चिंतन</string>
+    <string name="reflection_prompt_cta">आजचा मूड आणि कृतज्ञता नोंदवा</string>
+    <string name="reflection_saved_label">चिंतन जतन केले</string>
+    <string name="focus_banner_title">एकाग्रता सत्र</string>
+    <string name="focus_banner_subtitle">शांत आणि अखंड लक्ष</string>
+
+    <!-- Empty States -->
+    <string name="empty_today_title">पुढे एक स्वच्छ सूर्योदय आहे</string>
+    <string name="empty_today_body">तुमचा दिवस खुला आहे. लय तयार करण्यासाठी एक लहान काम किंवा सकाळची सवय जोडा.</string>
+    <string name="empty_today_cta">पहिले काम किंवा सवय जोडा</string>
+    <string name="empty_calendar_title">शांत दिवस</string>
+    <string name="empty_calendar_body">या तारखेला अद्याप कोणतीही नोंद किंवा नियोजन नाही.</string>
+    <string name="empty_habits_title">अद्याप कोणतीही सवय नाही</string>
+    <string name="empty_habits_body">सातत्यपूर्ण लहान पावले अर्थपूर्ण दिवस घडवतात. तुमची पहिली सवय तयार करा.</string>
+    <string name="empty_habits_cta">सवय तयार करा</string>
+    <string name="empty_goals_title">तुमची दिशा ठरवा</string>
+    <string name="empty_goals_body">मोठी ध्येये सोप्या आणि साध्य करता येण्याजोग्या टप्प्यांमध्ये विभागा.</string>
+    <string name="empty_goals_cta">ध्येय तयार करा</string>
+    <string name="empty_insights_title">निरीक्षणे तुमच्यासोबत वाढतात</string>
+    <string name="empty_insights_body">तुमचा साप्ताहिक आढावा पाहण्यासाठी काही कामे, सवयी किंवा एकाग्रता सत्रे पूर्ण करा.</string>
+
+    <!-- Quick Add Sheet -->
+    <string name="quick_add_title">डेमार्क मध्ये जोडा</string>
+    <string name="type_task">काम</string>
+    <string name="type_habit">सवय</string>
+    <string name="type_goal">ध्येय</string>
+    <string name="type_reflection">चिंतन</string>
+    <string name="field_title">शीर्षक</string>
+    <string name="field_notes">टीपा (ऐच्छिक)</string>
+    <string name="field_category">श्रेणी (ऐच्छिक)</string>
+    <string name="field_priority">प्राधान्य</string>
+    <string name="priority_low">कमी</string>
+    <string name="priority_medium">मध्यम</string>
+    <string name="priority_high">उच्च</string>
+    <string name="field_due_date">तारीख</string>
+    <string name="field_recurrence">पुनरावृत्ती</string>
+    <string name="recurrence_none">एकदाच</string>
+    <string name="recurrence_daily">दररोज</string>
+    <string name="recurrence_weekly">साप्ताहिक</string>
+    <string name="recurrence_monthly">मासिक</string>
+    <string name="field_target_count">दैनिक उद्दिष्ट</string>
+    <string name="field_unit">एकक</string>
+    <string name="default_unit_times">वेळा</string>
+    <string name="field_target_date">लक्ष्य तारीख</string>
+    <string name="field_first_milestone">पहिला टप्पा (ऐच्छिक)</string>
+    <string name="field_mood">मूड</string>
+    <string name="field_energy">ऊर्जा</string>
+    <string name="field_gratitude">कृतज्ञतेची भावना</string>
+    <string name="field_highlights">आजचे वैशिष्ट्य</string>
+    <string name="field_tomorrow_focus">उद्याचे मुख्य लक्ष</string>
+    <string name="error_title_required">कृपया शीर्षक प्रविष्ट करा</string>
+
+    <!-- Calendar -->
+    <string name="calendar_prev_month">मागील महिना</string>
+    <string name="calendar_next_month">पुढील महिना</string>
+    <string name="calendar_agenda_tasks">कामे</string>
+    <string name="calendar_agenda_habits">सवयींच्या नोंदी</string>
+    <string name="calendar_agenda_reflection">चिंतन</string>
+    <string name="calendar_jump_today">आज</string>
+
+    <!-- Habits -->
+    <string name="filter_active">सक्रिय</string>
+    <string name="filter_archived">संग्रहित</string>
+    <string name="streak_days">%1$d दिवस सातत्य</string>
+    <string name="habit_progress_format">%1$d / %2$d %3$s</string>
+    <string name="cd_increment_habit">सवयीची प्रगती वाढवा</string>
+    <string name="cd_toggle_habit">सवय पूर्ण किंवा अपूर्ण करा</string>
+    <string name="cd_toggle_task">काम पूर्ण किंवा अपूर्ण करा</string>
+    <string name="cd_delete_item">आयटम हटवा</string>
+
+    <!-- Goals -->
+    <string name="goals_filter_all">सर्व</string>
+    <string name="goals_filter_active">सक्रिय</string>
+    <string name="goals_filter_completed">पूर्ण</string>
+    <string name="milestone_add_hint">नवीन टप्पा जोडा…</string>
+    <string name="milestone_count">%2$d पैकी %1$d टप्पे पूर्ण</string>
+    <string name="goal_status_completed">पूर्ण</string>
+    <string name="goal_status_active">सक्रिय</string>
+    <string name="goal_status_paused">थांबलेले</string>
+
+    <!-- Insights -->
+    <string name="insights_weekly_consistency">साप्ताहिक सातत्य</string>
+    <string name="insights_habits_completed">पूर्ण सवयी</string>
+    <string name="insights_tasks_completed">पूर्ण कामे</string>
+    <string name="insights_focus_minutes">एकाग्रता मिनिटे</string>
+    <string name="insights_best_streak">सर्वोत्तम सातत्य</string>
+    <string name="insights_avg_mood">सरासरी मूड</string>
+    <string name="insights_reflections">चिंतने</string>
+    <string name="insights_last_7_days">मागील ७ दिवस</string>
+
+    <!-- Focus Timer -->
+    <string name="focus_title">एकाग्रता टाइमर</string>
+    <string name="focus_mode_quick">१० मि.</string>
+    <string name="focus_mode_pomodoro">२५ मि.</string>
+    <string name="focus_mode_deep">४५ मि.</string>
+    <string name="focus_session_complete">एकाग्रता सत्र जतन झाले</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">दिसणे</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">उजेड</string>
+    <string name="theme_dark">गडद</string>
+    <string name="settings_dynamic_color">डायनॅमिक रंग</string>
+    <string name="settings_dynamic_color_desc">Android 12+ वर वॉलपेपर रंग वापरा</string>
+    <string name="settings_language">भाषा</string>
+    <string name="lang_system">सिस्टम डीफॉल्ट</string>
+    <string name="lang_english">English (इंग्रजी)</string>
+    <string name="lang_marathi">मराठी</string>
+    <string name="settings_profile">वैयक्तिकरण</string>
+    <string name="settings_display_name">तुमचे नाव</string>
+    <string name="settings_display_name_hint">सकाळच्या शुभेच्छांमध्ये दिसेल</string>
+    <string name="settings_reminders">स्मरणपत्रे</string>
+    <string name="settings_morning_reminder">सकाळचे स्मरणपत्र</string>
+    <string name="settings_morning_reminder_desc">आजचे नियोजन पाहण्यासाठी सौम्य सूचना</string>
+    <string name="settings_privacy">गोपनीयता आणि साठवण</string>
+    <string name="settings_offline_title">१००% ऑफलाइन आणि खाजगी</string>
+    <string name="settings_offline_desc">सर्व कामे, सवयी, ध्येये आणि चिंतने फक्त तुमच्या डिव्हाइसवर सुरक्षित राहतात. खाते नाही, जाहिराती नाहीत.</string>
+    <string name="settings_version">डेमार्क v%1$s</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">दैनिक स्मरणपत्रे</string>
+    <string name="notif_channel_desc">डेमार्क कडून सकाळच्या सवयींची सौम्य आठवण</string>
+    <string name="notif_morning_title">एक नवीन सुरुवात तुमची वाट पाहत आहे</string>
+    <string name="notif_morning_body">आजच्या सवयी आणि प्राधान्ये तपासण्यासाठी एक शांत मिनिट घ्या.</string>
+    <string name="permission_notif_denied">सूचना परवानगी बंद आहे. स्मरणपत्रांसाठी सिस्टम सेटिंग्जमध्ये ती सुरू करा.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_dawn_banner">सूर्योदयाचे निसर्गचित्र</string>
+    <string name="cd_empty_illustration">सकाळच्या शांत टेबलाचे चित्र</string>
+    <string name="cd_settings">सेटिंग्ज उघडा</string>
+    <string name="cd_quick_add">काम, सवय, ध्येय किंवा चिंतन जोडा</string>
+    <string name="cd_mood_rating">मूड रेटिंग ५ पैकी %1$d</string>
+
+    <!-- Phase 2: Onboarding -->
+    <string name="onboarding_step_of">टप्पा %1$d / %2$d</string>
+    <string name="onboarding_next">पुढे चला</string>
+    <string name="onboarding_skip">वगळा</string>
+    <string name="onboarding_enter_dashboard">डेमार्क सुरू करा</string>
+    <string name="onboarding_welcome_title">प्रत्येक दिवस शांत स्पष्टतेने सुरू करा</string>
+    <string name="onboarding_welcome_body">कामांचे नियोजन करा, दैनंदिन सवयी जोपासा आणि सौम्य चिंतन करा — १००% ऑफलाइन, खाजगी आणि जाहिरातींशिवाय.</string>
+    <string name="onboarding_lang_title">तुमची भाषा निवडा</string>
+    <string name="onboarding_lang_body">तुम्ही हे कधीही सेटिंग्जमध्ये बदलू शकता.</string>
+    <string name="onboarding_goal_title">सध्या तुमच्यासाठी सर्वात महत्त्वाचे काय आहे?</string>
+    <string name="onboarding_goal_body">त्यानुसार आम्ही तुमच्या सकाळच्या शुभेच्छा आणि लक्ष जुळवून घेऊ.</string>
+    <string name="onboarding_goal_consistency">नियमित दैनंदिन सवयी घडवणे</string>
+    <string name="onboarding_goal_focus">सखोल एकाग्रतेचा वेळ राखणे</string>
+    <string name="onboarding_goal_balance">काम आणि शांततेचा समतोल</string>
+    <string name="onboarding_goal_milestones">महत्त्वाची ध्येये पूर्ण करणे</string>
+    <string name="onboarding_template_title">साध्या दिनचर्येने सुरुवात करायची का?</string>
+    <string name="onboarding_template_body">ऐच्छिक सुरुवातीच्या सवयी व कामे, जी तुम्ही कधीही बदलू किंवा हटवू शकता — किंवा रिकामे सुरू करा.</string>
+    <string name="template_blank_title">कोरे सुरू करा</string>
+    <string name="template_blank_desc">तुमची स्वतःची लय नव्याने तयार करा</string>
+    <string name="template_morning_title">शांत सकाळ</string>
+    <string name="template_morning_desc">पाणी, स्ट्रेचिंग, ध्यान आणि मुख्य ३ कामे</string>
+    <string name="template_focus_title">सखोल एकाग्रता दिवस</string>
+    <string name="template_focus_desc">लक्ष्य केंद्रित काम, शांत जेवण आणि आढावा</string>
+    <string name="template_wellness_title">आरोग्य आणि मनःशांती</string>
+    <string name="template_wellness_desc">चालणे, वाचन, पाणी आणि कृतज्ञता</string>
+    <string name="onboarding_reminder_optional">सकाळचे सौम्य स्मरणपत्र सुरू करा</string>
+    <string name="onboarding_reminder_note">फक्त सुरू केल्यावरच परवानगी विचारली जाईल.</string>
+    <string name="onboarding_replay">स्वागत मार्गदर्शन पुन्हा पहा</string>
+
+    <!-- Starter template items -->
+    <string name="tpl_habit_hydrate">पाणी प्या</string>
+    <string name="tpl_habit_hydrate_unit">ग्लास</string>
+    <string name="tpl_habit_stretch">सकाळचे स्ट्रेचिंग</string>
+    <string name="tpl_habit_meditate">शांत श्वसन</string>
+    <string name="tpl_habit_unit_min">मि.</string>
+    <string name="tpl_habit_walk">दररोज चालणे</string>
+    <string name="tpl_habit_read">शांतपणे वाचन</string>
+    <string name="tpl_habit_unit_pages">पाने</string>
+    <string name="tpl_task_top3">आजची मुख्य ३ प्राधान्ये निवडा</string>
+    <string name="tpl_task_deep_work">एकाग्र कामाचा वेळ</string>
+    <string name="tpl_task_lunch">स्क्रीनशिवाय दुपारचे जेवण</string>
+    <string name="tpl_task_review">संध्याकाळचा आढावा</string>
+    <string name="tpl_task_gratitude">संध्याकाळची कृतज्ञता नोंदवा</string>
+
+    <!-- Phase 2: Today Dashboard Counters & Time Blocks -->
+    <string name="counter_completed">पूर्ण</string>
+    <string name="counter_pending">बाकी</string>
+    <string name="counter_skipped">वगळलेले</string>
+    <string name="block_morning">सकाळ</string>
+    <string name="block_afternoon">दुपार</string>
+    <string name="block_evening">संध्याकाळ</string>
+    <string name="block_anytime">कधीही</string>
+    <string name="chip_focus_mode">एकाग्रता मोड</string>
+    <string name="chip_archived_tasks">संग्रहित</string>
+    <string name="chip_active_tasks">सक्रिय</string>
+    <string name="status_skipped">वगळले</string>
+    <string name="skip_reason_prefix">कारण: %1$s</string>
+
+    <!-- Phase 2: Task CRUD, Skip, Undo, Reorder -->
+    <string name="action_skip_task">वगळा</string>
+    <string name="action_undo">मागे घ्या</string>
+    <string name="action_unskip">पुनर्संचयित</string>
+    <string name="skip_dialog_title">आजपुरते वगळायचे का?</string>
+    <string name="skip_dialog_body">तुमचा पूर्वीचा इतिहास आणि पुढील नियोजन सुरक्षित राहील.</string>
+    <string name="skip_reason_label">कारण (ऐच्छिक)</string>
+    <string name="snackbar_task_completed">काम पूर्ण झाले</string>
+    <string name="snackbar_task_reopened">काम बाकी म्हणून नोंदवले</string>
+    <string name="snackbar_task_skipped">काम वगळले</string>
+    <string name="snackbar_task_archived">काम संग्रहित केले</string>
+    <string name="snackbar_task_restored">काम पुनर्संचयित केले</string>
+    <string name="snackbar_task_deleted">काम हटवले</string>
+    <string name="edit_task_title">काम संपादित करा</string>
+    <string name="field_start_time">सुरुवातीची वेळ</string>
+    <string name="field_end_time">समाप्तीची वेळ</string>
+    <string name="field_duration_min">कालावधी (मिनिटे)</string>
+    <string name="field_time_not_set">निश्चित नाही</string>
+    <string name="field_clear_time">काढा</string>
+    <string name="recurrence_custom">निवडक दिवस</string>
+    <string name="field_select_days">दिवस निवडा</string>
+    <string name="cd_drag_reorder">क्रम बदलण्यासाठी ओढा</string>
+    <string name="cd_edit_task">काम संपादित करा</string>
+    <string name="cd_skip_task">काम वगळा</string>
+    <string name="cd_more_options">अधिक पर्याय</string>
+    <string name="duration_minutes_short">%1$d मि.</string>
+    <string name="task_archived_badge">संग्रहित</string>
+    <string name="empty_archived_tasks">संग्रहित कामे नाहीत</string>
+    <string name="empty_archived_tasks_body">तुम्ही संग्रहित केलेली कामे त्यांच्या इतिहासासह येथे सुरक्षित राहतील.</string>
+
+    <!-- Phase 2: Habit Tracker Enhancements -->
+    <string name="habit_edit_title">सवय संपादित करा</string>
+    <string name="habit_frequency_label">वेळापत्रक</string>
+    <string name="habit_freq_daily">दररोज</string>
+    <string name="habit_freq_weekly">साप्ताहिक</string>
+    <string name="habit_target_days_week">आठवड्याचे दिवस</string>
+    <string name="habit_consistency_label">%1$d%% सातत्य</string>
+    <string name="habit_month_overview">मासिक नोंद</string>
+    <string name="habit_reminder_label">स्मरणपत्र</string>
+    <string name="habit_reminder_off">बंद</string>
+    <string name="habit_reminder_set">वेळ ठरवा</string>
+    <string name="habit_scheduled_days_hint">नियोजित दिवस</string>
+    <string name="habit_notif_title">सवयीची आठवण: %1$s</string>
+    <string name="habit_notif_body">आजचे लहान पाऊल तुमची लय स्थिर ठेवते.</string>
+    <string name="habit_monthly_calendar_title">पूर्णतेची दिनदर्शिका</string>
+    <string name="cd_habit_calendar">मासिक सवय दिनदर्शिका पहा</string>
+    <string name="cd_onboarding_art">सूर्योदयाच्या वाटेचे चित्र</string>
+    <string name="cd_habit_reminder">सवयीच्या स्मरणपत्राची वेळ</string>
+    <string name="habit_weekly_target_format">आठवड्यातून %1$d दिवस</string>
+    <string name="habit_consistency_this_month">या महिन्यात</string>
+
+    <!-- Phase 3: Focus Mode -->
+    <string name="focus_mode_5m">५ मि.</string>
+    <string name="focus_mode_25m">२५ मि.</string>
+    <string name="focus_mode_custom">सानुकूल</string>
+    <string name="focus_custom_minutes">%1$d मि.</string>
+    <string name="focus_resume">पुन्हा सुरू करा</string>
+    <string name="focus_link_task">कामाशी जोडा (ऐच्छिक)</string>
+    <string name="focus_no_task">कोणतेही काम जोडलेले नाही</string>
+    <string name="focus_recent_history">अलीकडील सत्रे</string>
+    <string name="focus_history_empty">पूर्ण झालेली एकाग्रता सत्रे येथे दिसतील.</string>
+    <string name="focus_status_completed">पूर्ण</string>
+    <string name="focus_status_partial">लवकर जतन केले</string>
+    <string name="focus_save_session">सत्र जतन करा</string>
+
+    <!-- Phase 3: Goal Tracker -->
+    <string name="goals_filter_archived">संग्रहित</string>
+    <string name="goal_status_archived">संग्रहित</string>
+    <string name="goal_create_title">ध्येय तयार करा</string>
+    <string name="goal_edit_title">ध्येय संपादित करा</string>
+    <string name="goal_category_career">करिअर</string>
+    <string name="goal_category_fitness">आरोग्य</string>
+    <string name="goal_category_learning">शिक्षण</string>
+    <string name="goal_category_personal">वैयक्तिक</string>
+    <string name="goal_horizon_label">कालावधी</string>
+    <string name="goal_horizon_days">%1$d दिवस</string>
+    <string name="goal_linked_tasks">जोडलेली कामे</string>
+    <string name="goal_link_task_action">काम जोडा</string>
+    <string name="goal_unlink_task">वेगळे करा</string>
+    <string name="goal_no_available_tasks">जोडण्यासाठी कोणतीही सक्रिय कामे उपलब्ध नाहीत.</string>
+    <string name="goal_weekly_review">साप्ताहिक आढावा नोंद</string>
+    <string name="goal_weekly_review_hint">या आठवड्यात काय प्रगती झाली? काय बदलायचे आहे?</string>
+    <string name="goal_weekly_review_saved">आढावा जतन केला</string>
+    <string name="goal_progress_summary">%2$d पैकी %1$d टप्पे पूर्ण</string>
+    <string name="goal_milestones_title">टप्पे</string>
+    <string name="goal_empty_archived">संग्रहित ध्येये नाहीत</string>
+    <string name="goal_empty_archived_body">संग्रहित ध्येये त्यांच्या टप्प्यांसह येथे सुरक्षित राहतात.</string>
+
+    <!-- Phase 3: Daily Reflection -->
+    <string name="reflection_title">दैनंदिन चिंतन</string>
+    <string name="reflection_prev_day">मागील दिवस</string>
+    <string name="reflection_next_day">पुढील दिवस</string>
+    <string name="reflection_journal_label">संक्षिप्त डायरी (ऐच्छिक)</string>
+    <string name="reflection_journal_hint">आजचा दिवस कसा गेला याबद्दल एखादी शांत ओळ…</string>
+    <string name="reflection_wins_label">आजचे यश</string>
+    <string name="reflection_win_hint">एखादे लहान यश जोडा…</string>
+    <string name="reflection_top3_label">उद्याची मुख्य ३ प्राधान्ये</string>
+    <string name="reflection_priority_hint">प्राधान्य %1$d</string>
+    <string name="reflection_mood_1">कमी</string>
+    <string name="reflection_mood_2">अस्वस्थ</string>
+    <string name="reflection_mood_3">स्थिर</string>
+    <string name="reflection_mood_4">छान</string>
+    <string name="reflection_mood_5">प्रसन्न</string>
+    <string name="reflection_energy_1">थकलेले</string>
+    <string name="reflection_energy_2">हलकी</string>
+    <string name="reflection_energy_3">संतुलित</string>
+    <string name="reflection_energy_4">उत्साही</string>
+    <string name="reflection_energy_5">ऊर्जावान</string>
+    <string name="reflection_evening_card_title">संध्याकाळचा आढावा</string>
+    <string name="reflection_evening_card_body">मूड, आजचे यश आणि उद्याची मुख्य ३ कामे नोंदवा</string>
+    <string name="reflection_saved_snackbar">चिंतन जतन केले</string>
+    <string name="reflection_empty_past">या दिवसासाठी कोणतेही चिंतन नोंदवलेले नाही.</string>
+
+    <!-- Phase 3: Smart Routine Suggestions (100% Offline Rules) -->
+    <string name="suggestion_badge">सौम्य सूचना</string>
+    <string name="suggestion_card_title">\"%1$s\" मध्ये बदल करायचा का?</string>
+    <string name="suggestion_card_body">अलीकडे %1$d वेळा वगळले गेले. लहान बदल केल्याने सातत्य ठेवणे सोपे होते — कोणताही दबाव नाही.</string>
+    <string name="suggestion_action_shorter">कमी वेळ (%1$d मि.)</string>
+    <string name="suggestion_action_move">%1$s मध्ये हलवा</string>
+    <string name="suggestion_action_split">लहान टप्प्यांत विभागा</string>
+    <string name="suggestion_action_dismiss">बंद करा</string>
+    <string name="suggestion_split_part1">%1$s — भाग १</string>
+    <string name="suggestion_split_part2">%1$s — भाग २</string>
+    <string name="suggestion_applied_snackbar">दिनचर्येत बदल केला</string>
+
+    <!-- Phase 4: Insights & Analytics -->
+    <string name="insights_daily_rate_title">आजचा पूर्णतेचा दर</string>
+    <string name="insights_daily_rate_subtitle">%2$d पैकी %1$d नियोजित पूर्ण</string>
+    <string name="insights_no_scheduled_today">आज नियोजित कामे नाहीत</string>
+    <string name="insights_trend_title">पूर्णतेचा कल</string>
+    <string name="insights_range_weekly">७ दिवस</string>
+    <string name="insights_range_monthly">३० दिवस</string>
+    <string name="insights_habit_consistency">सवयींचे सातत्य</string>
+    <string name="insights_focus_total_title">लक्ष कालावधी</string>
+    <string name="insights_focus_last7">मागील ७ दिवस: %1$d मि.</string>
+    <string name="insights_goal_summary_title">ध्येय प्रगती</string>
+    <string name="insights_goal_summary_counts">%1$d सक्रिय • %2$d पूर्ण</string>
+    <string name="insights_goal_summary_empty">अजून सक्रिय ध्येये नाहीत</string>
+    <string name="insights_heatmap_title">मासिक हीटमॅप</string>
+    <string name="insights_heatmap_less">कमी</string>
+    <string name="insights_heatmap_more">जास्त</string>
+    <string name="insights_tasks_done_short">पूर्ण कामे</string>
+    <string name="insights_habits_done_short">नोंदवलेल्या सवयी</string>
+
+    <!-- Phase 4: Quiet Hours, Local Backup & Privacy -->
+    <string name="settings_quiet_hours">शांत वेळ</string>
+    <string name="settings_quiet_hours_desc">विश्रांतीच्या वेळेत स्मरणपत्रे थांबवा</string>
+    <string name="settings_quiet_start">पासून</string>
+    <string name="settings_quiet_end">पर्यंत</string>
+    <string name="settings_backup_title">स्थानिक बॅकअप</string>
+    <string name="settings_backup_desc">तुमचा डेटा खाजगी JSON फाईल म्हणून निर्यात किंवा पुनर्प्राप्त करा. स्टोरेज परवानगीची गरज नाही.</string>
+    <string name="settings_export_json">JSON निर्यात</string>
+    <string name="settings_import_json">JSON आयात</string>
+    <string name="backup_export_success">बॅकअप यशस्वीरित्या निर्यात केला</string>
+    <string name="backup_export_failed">बॅकअप निर्यात करता आला नाही</string>
+    <string name="backup_import_confirm_title">बॅकअपमधून पुनर्प्राप्त करायचे का?</string>
+    <string name="backup_import_confirm_body">हे सध्याच्या डिव्हाइसवरील नोंदी निवडलेल्या बॅकअपने बदलेल (स्कीमा v%1$d, निर्यात %2$s).</string>
+    <string name="backup_import_confirm_action">पुनर्प्राप्त करा</string>
+    <string name="backup_import_success">बॅकअप पुनर्प्राप्त केला</string>
+    <string name="backup_import_invalid">अवैध किंवा असमर्थित बॅकअप फाईल</string>
+    <string name="settings_privacy_info">गोपनीयता माहिती</string>
+    <string name="settings_privacy_info_desc">डेमार्क तुमचा डेटा ऑफलाइन कसा सुरक्षित ठेवते ते जाणून घ्या</string>
+    <string name="settings_delete_all">सर्व डेटा हटवा</string>
+    <string name="settings_delete_all_desc">या डिव्हाइसवरील सर्व स्थानिक नोंदी कायमच्या हटवा</string>
+    <string name="delete_all_confirm_title">सर्व स्थानिक डेटा हटवायचा का?</string>
+    <string name="delete_all_confirm_body">यामुळे सर्व कामे, सवयी, ध्येये, लक्ष सत्रे, चिंतन आणि स्मरणपत्रे कायमची हटवली जातील. हे पूर्ववत करता येणार नाही.</string>
+    <string name="delete_all_confirm_action">सर्व हटवा</string>
+    <string name="delete_all_done_snackbar">सर्व स्थानिक डेटा हटवला</string>
+
+    <!-- Phase 4: Privacy Info Screen -->
+    <string name="privacy_title">गोपनीयता आणि डेटा</string>
+    <string name="privacy_hero_title">तुमची दिनचर्या तुमच्याच डिव्हाइसवर राहते</string>
+    <string name="privacy_hero_body">डेमार्क पूर्णपणे ऑफलाइन बनवले आहे — कोणतेही सर्व्हर नाही, खाते नाही, ट्रॅकिंग नाही आणि जाहिराती नाहीत.</string>
+    <string name="privacy_section_storage_title">केवळ स्थानिक स्टोरेज</string>
+    <string name="privacy_section_storage_body">सर्व कामे, सवयी, ध्येये, लक्ष नोंदी आणि चिंतन डिव्हाइसवरील Room डेटाबेस आणि DataStore मध्ये जतन केले जातात. कोणताही डेटा इंटरनेटवर पाठवला जात नाही.</string>
+    <string name="privacy_section_backup_title">डॉक्युमेंट पिकरद्वारे खाजगी बॅकअप</string>
+    <string name="privacy_section_backup_body">JSON निर्यात आणि आयात Android च्या Storage Access Framework चा वापर करतात. डेमार्क कधीही व्यापक स्टोरेज परवानगी मागत नाही.</string>
+    <string name="privacy_section_notif_title">किमान परवानग्या</string>
+    <string name="privacy_section_notif_body">तुम्ही सकाळची किंवा सवयीची स्मरणपत्रे चालू केल्यावरच डेमार्क सूचना परवानगी मागते. शांत वेळ विश्रांतीचा वेळ अबाधित ठेवते.</string>
+    <string name="privacy_section_control_title">पूर्ण नियंत्रण आणि हटवणे</string>
+    <string name="privacy_section_control_body">तुम्ही सेटिंग्जमधून कधीही डेटा निर्यात करू शकता किंवा कायमचा हटवू शकता, किंवा अ‍ॅप अनइंस्टॉल करू शकता.</string>
+
+    <!-- Daymark UX Polish -->
+    <string name="onboarding_name_label">तुमचे नाव (ऐच्छिक)</string>
+    <string name="onboarding_name_hint">तुमच्या दैनंदिन शुभेच्छांसाठी — फक्त या डिव्हाइसवर जतन होते</string>
+    <string name="onboarding_goal_custom">सानुकूल</string>
+    <string name="onboarding_goal_custom_hint">तुमचे स्वतःचे ध्येय किंवा लक्ष लिहा…</string>
+    <string name="form_more_options">अधिक पर्याय</string>
+    <string name="form_fewer_options">कमी पर्याय</string>
+    <string name="form_time_slot_label">केव्हा</string>
+    <string name="form_goal_link_label">ध्येयाशी जोडा</string>
+    <string name="form_goal_none">ध्येय नाही</string>
+    <string name="form_habit_name_label">सवयीचे नाव</string>
+    <string name="form_goal_title_label">ध्येयाचे शीर्षक</string>
+    <string name="form_task_title_label">काय करायचे आहे?</string>
+    <string name="reflection_add_priority_hint">उद्याचे प्राधान्य जोडा…</string>
+    <string name="reflection_top3_count">%1$d / 3 जोडले</string>
+    <string name="focus_custom_input_label">मिनिटे (१–१८०)</string>
+    <string name="focus_custom_error_range">१ ते १८० मिनिटांच्या दरम्यान वेळ निवडा</string>
+    <string name="focus_minus_5m">-5 मि.</string>
+    <string name="focus_minus_1m">-1 मि.</string>
+    <string name="focus_plus_1m">+1 मि.</string>
+    <string name="focus_plus_5m">+5 मि.</string>
+    <string name="goal_details_expand">तपशील आणि साप्ताहिक आढावा</string>
+
+    <!-- Continuous Ringing Alarm System -->
+    <string name="alarm_channel_name">काम व सवयीचे अलार्म</string>
+    <string name="alarm_channel_desc">पूर्ण होईपर्यंत किंवा बंद करेपर्यंत वाजणारे पूर्ण-स्क्रीन अलार्म</string>
+    <string name="alarm_notification_ringing_body">पूर्ण करण्यासाठी, स्नूझ किंवा बंद करण्यासाठी टॅप करा</string>
+    <string name="alarm_notification_reminder_body">तुमच्या नियोजित डेमार्क दिनचर्येची वेळ झाली आहे</string>
+    <string name="alarm_action_mark_done">पूर्ण झाले</string>
+    <string name="alarm_action_snooze_5m">५ मि. स्नूझ</string>
+    <string name="alarm_action_snooze_10m">१० मि. स्नूझ</string>
+    <string name="alarm_action_dismiss">बंद करा</string>
+    <string name="cd_alarm_ringing">अलार्म वाजत आहे</string>
+    <string name="reminder_mode_label">स्मरणपत्र प्रकार</string>
+    <string name="reminder_mode_off">बंद</string>
+    <string name="reminder_mode_notification">सूचना</string>
+    <string name="reminder_mode_alarm">अलार्म</string>
+    <string name="reminder_mode_alarm_desc">बंद, स्नूझ किंवा पूर्ण होईपर्यंत वाजत राहते</string>
+    <string name="alarm_perm_dialog_title">विश्वासार्ह अलार्म सुरू करा</string>
+    <string name="alarm_perm_dialog_body">फोन लॉक किंवा झोपलेला असतानाही वेळेवर वाजण्यासाठी, डेमार्क या ऐच्छिक परवानग्या फक्त अलार्म मोडसाठी वापरते.</string>
+    <string name="alarm_perm_notif_label">सूचना</string>
+    <string name="alarm_perm_exact_label">अलार्म आणि स्मरणपत्रे</string>
+    <string name="alarm_perm_fullscreen_label">पूर्ण-स्क्रीन सूचना</string>
+    <string name="alarm_perm_open_settings">परवानगी द्या</string>
+    <string name="alarm_perm_granted">मंजूर</string>
+    <string name="alarm_perm_use_notification_fallback">ऐवजी सूचना वापरा</string>
+    <string name="settings_allow_alarms_quiet_hours">शांत वेळेत अलार्म वाजू द्या</string>
+    <string name="settings_allow_alarms_quiet_hours_desc">अलार्म वाजत राहतील; सामान्य सूचना शांत राहतील</string>
+
+    <!-- Custom Goal Time Horizon -->
+    <string name="goal_horizon_custom">सानुकूल</string>
+    <string name="goal_horizon_custom_days_label">दिवस (१–१८२५)</string>
+    <string name="goal_horizon_custom_error">१ ते १८२५ दिवसांच्या दरम्यान प्रविष्ट करा</string>
+    <string name="goal_horizon_pick_date">शेवटची तारीख निवडा</string>
+    <string name="goal_horizon_days_badge">%1$d दिवसांचे ध्येय</string>
+    <string name="goal_time_elapsed_label">दिवस %1$d / %2$d</string>
+
+    <!-- Compulsory Display Name & Gentle Prompt -->
+    <string name="onboarding_name_required_label">तुमचे नाव</string>
+    <string name="onboarding_name_required_hint">दैनंदिन शुभेच्छांसाठी आवश्यक — फक्त या डिव्हाइसवर जतन होते</string>
+    <string name="onboarding_name_error_required">पुढे जाण्यासाठी कृपया तुमचे नाव प्रविष्ट करा</string>
+    <string name="settings_display_name_error_required">नाव रिकामे ठेवता येणार नाही</string>
+    <string name="today_missing_name_title">तुमचे नाव जोडा</string>
+    <string name="today_missing_name_body">सेटिंग्जमध्ये तुमच्या दैनंदिन शुभेच्छा ऑफलाइन वैयक्तिकृत करा.</string>
+    <string name="today_missing_name_cta">नाव जोडा</string>
+</resources>
