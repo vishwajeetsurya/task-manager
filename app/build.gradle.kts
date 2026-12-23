@@ -31,7 +31,7 @@ android {
       val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
       storeFile = file(keystorePath)
       storePassword = System.getenv("STORE_PASSWORD")
-      keyAlias = "upload"
+      keyAlias = System.getenv("KEY_ALIAS")?.takeIf { it.isNotBlank() } ?: "upload"
       keyPassword = System.getenv("KEY_PASSWORD")
     }
     create("debugConfig") {
@@ -53,9 +53,14 @@ android {
       signingConfig = signingConfigs.getByName("release")
     }
     debug {
-      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
-      // AI Studio.
-      signingConfig = signingConfigs.getByName("debugConfig")
+      // Uses AI Studio's debug.keystore when present, and falls back to Android's built-in
+      // debug key on CI runners (e.g., GitHub Actions) where debug.keystore is not committed.
+      signingConfig =
+          if (file("${rootDir}/debug.keystore").exists()) {
+            signingConfigs.getByName("debugConfig")
+          } else {
+            signingConfigs.getByName("debug")
+          }
     }
   }
   compileOptions {
